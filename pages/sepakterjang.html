@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sepak Terjang Shyantica</title>
+    <link rel="stylesheet" href="/css/sepakterjang.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fa-solid fa-video"></i> Galeri Video Shyantica</h1>
+            <p>Koleksi video menarik yang layak masuk on the spot</p>
+        </header>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="belanda">Belanda</button>
+            <button class="filter-btn" data-filter="anak">Anak</button>
+            <button class="filter-btn" data-filter="punggawa">Punggawa</button>
+        </div>
+        
+        <div class="video-gallery">
+            <!-- Video 1 -->
+            <div class="video-item" data-category="belanda">
+                <div class="video-thumbnail">
+                    <img src="/images/belanda1.jpeg" alt="Belanda">
+                    <div class="play-button" data-video-id="video1">
+                        ▶
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Salju di Belanda</h3>
+                    <p>Hamparan salju di sekitar apartemen, menjadi saksi bisu bahwa mencari euro tidak selalu mudah</p>
+                    <div class="video-meta">
+                        <span class="video-category">Belanda</span>
+                        <span>Guido</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video 2 -->
+            <div class="video-item" data-category="punggawa">
+                <div class="video-thumbnail">
+                    <img src="../images/gembul2.jpeg" alt="punggawa">
+                    <div class="play-button" data-video-id="video2">
+                        ▶
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Gimbul dalam AI</h3>
+                    <p>Gimbul yang mletre berubah menjadi Gimbul yang gagah</p>
+                    <div class="video-meta">
+                        <span class="video-category">Punggawa</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video 3 -->
+            <div class="video-item" data-category="anak">
+                <div class="video-thumbnail">
+                    <img src="../images/olaf2.jpeg" alt="anak">
+                    <div class="play-button" data-video-id="video3">
+                        ▶
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Olaf Sang Magister</h3>
+                    <p>Proficiat untuk gelar S2 nya, Shyantica Squad turut bangga</p>
+                    <div class="video-meta">
+                        <span class="video-category">Anak</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video 4 -->
+            <div class="video-item" data-category="anak">
+                <div class="video-thumbnail">
+                    <img src="../images/anobey2.jpeg" alt="anak">
+                    <div class="play-button" data-video-id="video4">
+                        ▶
+                    </div>
+                </div>
+                <div class="video-info">
+                    <h3>Member EXO yang baru</h3>
+                    <p>Rekaman langsung tanah banjir pekalongan untuk EXO L semuanya</p>
+                    <div class="video-meta">
+                        <span class="video-category">Anak</span>
+                    </div>
+                </div>
+            </div>
+            
+           
+        </div>
+        
+        <!-- Modal untuk menampilkan video -->
+        <div class="video-modal" id="videoModal">
+            <div class="modal-content">
+                <button class="close-modal" id="closeModal">&times;</button>
+                <video id="modal-video" controls>
+                    <source src="" type="video/mp4">
+                    Browser Anda tidak mendukung pemutaran video.
+                </video>
+                <div class="modal-info">
+                    <h3 id="modal-title"></h3>
+                    <p id="modal-description"></p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Tombol Kembali -->
+            <div class="back-button-container">
+                <a href="../index.html">
+                    <button class="back-button" id="back-button"><i class="fa-solid fa-arrow-left"></i>
+                Kembali ke Halaman Utama</button></a>
+            </div>
+
+        <footer>
+            <p>&copy; 2026 Anobey</p>
+        </footer>
+    </div>
+    <script src="../js/sepakterjang.js"></script>
+</body>
+</html>

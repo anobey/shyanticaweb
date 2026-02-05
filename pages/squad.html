@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shyantica Squad</title>
+  <link rel="stylesheet" href="/css/squad.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-camera-retro"></i> Galeri Foto Shyantica</h1>
+            <p>Koleksi foto-foto menarik Shyantica Squad</p>
+        </div>
+    </header>
+    
+    <section class="filter-section">
+        <div class="container">
+            <h2>Filter Kategori</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="keluarga">Keluarga</button>
+                <button class="filter-btn" data-filter="orangtua">Orang Tua</button>
+                <button class="filter-btn" data-filter="anak">Anak</button>
+                <button class="filter-btn" data-filter="cucu">Cucu</button>
+                <button class="filter-btn" data-filter="punggawa">Punggawa</button>
+            </div>
+        </div>
+    </section>
+    
+    <section class="gallery-container">
+        <div class="container">
+            <!-- Informasi halaman dan jumlah item -->
+            <div class="page-info">
+                <p id="page-status">Menampilkan 1-6 dari 10 foto</p>
+            </div>
+            
+            <div class="gallery" id="gallery">
+                <!-- Item akan dimuat secara dinamis -->
+            </div>
+            
+            <!-- Pagination Controls -->
+            <div class="pagination-controls">
+                <button id="prev-page" class="pagination-btn" disabled>
+                    <i class="fas fa-chevron-left"></i> Sebelumnya
+                </button>
+                
+                <div class="page-numbers" id="page-numbers">
+                    <!-- Page numbers will be generated here -->
+                </div>
+                
+                <button id="next-page" class="pagination-btn">
+                    Selanjutnya <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <!-- Tombol Kembali -->
+            <div class="back-button-container">
+                <a href="../index.html">
+                    <button class="back-button" id="back-button">
+                        <i class="fa-solid fa-arrow-left"></i> Kembali ke Halaman Utama
+                    </button>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Lightbox untuk menampilkan gambar besar -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="close-lightbox">&times;</span>
+        <div class="lightbox-nav">
+            <button id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button id="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Anobey</p>
+        </div>
+    </footer>
+    
+    <script src="../js/squad.js"></script>
+</body>
+</html>
